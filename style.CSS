@@ -1,0 +1,17 @@
+h1{
+
+text-transform: uppercase;
+line-height: 120%;
+text-decoration: underline;
+}
+
+p{
+width: 300px;
+border: 1px solid;
+padding: 10px;
+white-space: pre-wrap;
+word-wrap: break-word;
+text-align: justify;
+}
+
+
